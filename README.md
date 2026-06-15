@@ -1,8 +1,0 @@
-![alt text](b1-1.PNG)
-![alt text](b2.PNG)
-![alt text](b3-1.PNG)
-![alt text](b4.PNG)
-![alt text](b5.PNG)
-![alt text](b2.js1.PNG)
-![alt text](b2.js3.PNG)
-![alt text](b2.js3-1.PNG)
